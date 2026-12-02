@@ -1,0 +1,11 @@
+{
+  "context": {"project": "fictional-demo", "environment": "offline", "branch": "example", "schema_version": "demo-1", "adapter_version": "demo-1"},
+  "schema": {"DemoQuest": {"Target": "int", "RewardId": "int"}},
+  "baseline": {"DemoQuest": {"101": {"Target": 3, "RewardId": 10}, "102": {"Target": 1, "RewardId": 10}, "199": {"Target": 9, "RewardId": 10}}, "DemoReward": {"10": {"Amount": 100}, "20": {"Amount": 200}}},
+  "scope": ["DemoQuest/101/RewardId", "DemoQuest/102/<row>", "DemoQuest/103/<row>"],
+  "changes": [
+    {"kind": "update", "table": "DemoQuest", "row_id": "101", "field": "RewardId", "expected_old": 10, "new": 20},
+    {"kind": "delete", "table": "DemoQuest", "row_id": "102", "field": "<row>", "expected_old": {"Target": 1, "RewardId": 10}},
+    {"kind": "create", "table": "DemoQuest", "row_id": "103", "field": "<row>", "expected_absent": true, "new": {"Target": 5, "RewardId": 10}}
+  ]
+}

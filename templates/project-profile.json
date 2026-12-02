@@ -1,0 +1,14 @@
+{
+  "template_version": "1.0",
+  "readiness": "blocked",
+  "project": {"name": null, "id": null, "environment": null, "branch": null},
+  "roles": {"user": "游戏系统策划", "assistant": "配置执行者", "runtime_acceptor": null},
+  "sources": {"design": null, "config_authority": null, "knowledge_index": null, "knowledge_refresh": null},
+  "connection": {"adapter": null, "service_url": null, "tool_version": null, "credential_env_names": [], "serial_same_account": true},
+  "capabilities": {"identity": null, "schema": null, "rows": null, "enums": null, "custom_types": null, "dependencies": null, "create": null, "update": null, "delete": null, "atomic_version_guard": null, "idempotency": null, "transaction_scope": null, "pagination": null, "rate_limit": null},
+  "encoding": {"field_id_map": null, "enum_semantics": null, "custom_member_keys": null, "bool_wire_format": null, "null_semantics": null},
+  "policy": {"write_target": null, "row_data_only": true, "review_required": true, "local_export_read_only": true, "draft_save_meaning": null, "formal_publish_owner": null},
+  "paths": {"review_renderer": null, "evidence_root": "session/requirements", "log_root": null, "export_root": null},
+  "release": {"export_command": null, "build_command": null, "runtime_data_root": null, "runtime_cases": []},
+  "verification": {"checked_at": null, "evidence": null, "limitations": []}
+}
